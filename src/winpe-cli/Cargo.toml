@@ -1,0 +1,17 @@
+[package]
+name = "winpe-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "winpe-cli"
+path = "main.rs"
+
+[dependencies]
+serde_json = "1"
+winpe-core = { path = "../winpe-core" }
+winpe-dism = { path = "../winpe-dism" }

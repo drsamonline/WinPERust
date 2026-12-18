@@ -1,0 +1,2 @@
+# Build configuration inherits machine-global MSVC, Windows SDK, rust-lld.exe,
+# and jobs settings from ~/.cargo/config.toml.

@@ -1,0 +1,8 @@
+/target/
+/bin/
+/cache/
+/out/
+/work/
+**/*.iso
+**/*.wim
+**/*.esd
