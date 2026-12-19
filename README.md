@@ -1,5 +1,11 @@
 # WinPERust — Micro Windows 10/11 PE & Rust Recovery Suite
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="WinPERust: Offline-first, open source - no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
 **Author:** Dr. Sohil Momin ([drsamonline.github.com](https://drsamonline.github.com))  
 **License:** [MIT](LICENSE) (`SPDX-License-Identifier: MIT`)
 
