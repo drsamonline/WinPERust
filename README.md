@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="WinPERust: Offline-first, open source - no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="WinPERust: WinPERust - Micro Windows 10/11 PE &amp; Rust Recovery Suite" width="100%">
 </p>
 <!-- visual:end -->
 
